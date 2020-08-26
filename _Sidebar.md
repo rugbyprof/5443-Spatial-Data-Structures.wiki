@@ -1,12 +1,20 @@
-**Basic Definitions**
+**Basic Terms**
 * [[Points, Lines, Polygons]]
-* [[Binary Trees]]
-* [[Graphs]]
 * [[Raster vs Vector]]
 * [[Topological Relationships]]
-* [[Minimum Bounding Rectangle]]
+* [[Bounding Rectangle]]
+* [[Bounding Polygon]]
+* [[Concave]]
+* [[Convex]]
+* [[Spatial Interpolation]]
+* [[GIS]]
+* [[GPS]]
 
-**Trees**
+** Generic DataStructures**
+* [[Binary Trees]]
+* [[Graphs]]
+
+**Spatial Trees**
 * [[B-Tree]]
 * [[R-Tree]]
 * [[R*-Tree]]
@@ -16,8 +24,11 @@
 * [[KD-Tree]]
 
 **Clustering**
-* [[Dbscan]]
-* [[K-Means]]
+* [[Partition clustering]]
+* [[Hierarchical clustering]]
+* [[Fuzzy clustering]]
+* [[Density-based clustering]]
+* [[Model-based clustering]]
 
 **Algorithms**
 * [[Douglass Peucker]]
