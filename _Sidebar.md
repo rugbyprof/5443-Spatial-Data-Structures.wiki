@@ -10,7 +10,7 @@
 * [[GIS]]
 * [[GPS]]
 
-** Generic DataStructures**
+**Generic DataStructures**
 * [[Binary Trees]]
 * [[Graphs]]
 
