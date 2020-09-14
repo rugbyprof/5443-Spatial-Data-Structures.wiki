@@ -35,3 +35,4 @@
 * [[Shortest Path]]
 * [[Nearest Neighbor]]
 * [[Polygon_triangulation]]
+* [[Convex hull]]
