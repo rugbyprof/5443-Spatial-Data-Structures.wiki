@@ -1,0 +1,1 @@
+Given a set of points, find the smallest convex polyhedron/polygon containing all the points.
